@@ -87,12 +87,7 @@ public class VehicleInventoryApp {
         for (int i = 0; i < vehicleArray.length; i++) {
             if (vehicleArray[i] != null){
                 //System.out.println("Vehicle " + (i + 1) + ": ");
-                System.out.printf("%d,%s,%s,%d,%.2f\n",
-                        vehicleArray[i].getVehicleId(),
-                        vehicleArray[i].getMakeModel(),
-                        vehicleArray[i].getColor(),
-                        vehicleArray[i].getOdometerReading(),
-                        vehicleArray[i].getPrice());
+                System.out.println(vehicleArray[i].toString());
             }
         }
 
@@ -108,12 +103,7 @@ public class VehicleInventoryApp {
         for (int i = 0; i < vehicleArray.length; i++) {
             if (vehicleArray[i] != null) {
                 if (vehicleArray[i].getMakeModel().equalsIgnoreCase(makeModel)){
-                    System.out.printf("%d,%s,%s,%d,%.2f\n",
-                            vehicleArray[i].getVehicleId(),
-                            vehicleArray[i].getMakeModel(),
-                            vehicleArray[i].getColor(),
-                            vehicleArray[i].getOdometerReading(),
-                            vehicleArray[i].getPrice());
+                    System.out.println(vehicleArray[i]);
 
                 }
 
@@ -140,12 +130,7 @@ public class VehicleInventoryApp {
             if (vehicleArray[i] != null) {
 
                 if (vehicleArray[i].getPrice() <= maxPrice && vehicleArray[i].getPrice() >= minPrice) {
-                    System.out.printf("%d,%s,%s,%d,%.2f\n",
-                            vehicleArray[i].getVehicleId(),
-                            vehicleArray[i].getMakeModel(),
-                            vehicleArray[i].getColor(),
-                            vehicleArray[i].getOdometerReading(),
-                            vehicleArray[i].getPrice());
+                    System.out.println(vehicleArray[i]);
                 }
 
             }
@@ -164,12 +149,7 @@ public class VehicleInventoryApp {
         for (int i = 0; i < vehicleArray.length; i++) {
             if (vehicleArray[i] != null) {
                 if (vehicleArray[i].getColor().equalsIgnoreCase(color)){
-                    System.out.printf("%d,%s,%s,%d,%.2f\n",
-                            vehicleArray[i].getVehicleId(),
-                            vehicleArray[i].getMakeModel(),
-                            vehicleArray[i].getColor(),
-                            vehicleArray[i].getOdometerReading(),
-                            vehicleArray[i].getPrice());
+                    System.out.println(vehicleArray[i]);
 
                 }
 

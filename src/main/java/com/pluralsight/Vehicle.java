@@ -93,5 +93,14 @@ public class Vehicle {
         this.price = price;
     }
 
-
+    @Override
+    public String toString() {
+        return "Vehicle{" +
+                "vehicleId=" + vehicleId +
+                ", makeModel='" + makeModel + '\'' +
+                ", color='" + color + '\'' +
+                ", odometerReading=" + odometerReading +
+                ", price=" + price +
+                '}';
+    }
 }
